@@ -1,0 +1,48 @@
+# 环境变量（包含 API 密钥，绝对不能上传）
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# 虚拟环境
+.conda/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 向量数据库（本地数据，不需要上传）
+chroma_db/
+*.sqlite3
+chat.db
+
+# 前端构建产物
+frontend/dist/
+frontend/node_modules/
+
+# 日志
+logs/*.log
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 数据文件（根据需要调整）
+# data/chunks.json
+
+# 环境变量模板（可以上传，但不含真实密钥）
+# .env.example
